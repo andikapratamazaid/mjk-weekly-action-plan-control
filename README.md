@@ -1,4 +1,4 @@
-# Weekly Action Plan & Plan-vs-Real Control Analytics — PT Modern Jaya Konstruksi
+# Weekly Action Plan & Plan-vs-Real Control Analytics PT Modern Jaya Konstruksi
 
 **Power BI weekly execution control for six industrial plant work packages: planned
 work-days, cumulative progress, weekly velocity, stalled packages, and quality scope.**
